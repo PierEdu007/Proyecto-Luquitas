@@ -15,14 +15,14 @@ App Android de gestión de dinero **100 % offline** con IA opcional. Registra in
 
 ---
 
-## 📲 Instalar la app desde GitHub (sin compilar)
+## Instalar la app desde GitHub (sin compilar)
 
 La forma más rápida es descargar el APK ya compilado desde los **Releases** del repositorio:
 
-👉 **[Abrir descargas (Releases)](https://github.com/PierEdu007/Proyecto-Luquitas/releases)**
+**[Abrir descargas (Releases)](https://github.com/PierEdu007/Proyecto-Luquitas/releases)**
 
 1. En la última versión publicada (ej. `v1.1.0`), descarga uno de estos archivos:
-   - **`app-arm64-v8a-release.apk`** ⭐ recomendado para la gran mayoría de celulares Android modernos (20,5 MB aprox.).
+   - **`app-arm64-v8a-release.apk`**  recomendado para la gran mayoría de celulares Android modernos (20,5 MB aprox.).
    - **`app-release.apk`** universal (56 MB), si no sabes qué arquitectura tiene tu equipo. Sirve igual.
 2. Copia el APK a tu celular (por cable, USB, nube, etc.) y ábrelo para instalarlo.
 3. Android pedirá permiso para instalar desde “orígenes desconocidos” (origen: Archivos o tu navegador). Acéptalo **solo para esa instalación**; es el mecanismo normal de instalación lateral (sideload) de un APK personal.
@@ -44,7 +44,7 @@ Descarga el APK de la nueva versión en Releases e instálalo **encima** del ant
 
 ---
 
-## 🛠️ Compilar desde el código fuente
+##  Compilar desde el código fuente
 
 ### Requisitos
 
@@ -77,7 +77,7 @@ Los APK quedan en `build/app/outputs/flutter-apk/` (`app-arm64-v8a-release.apk`,
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
 - **Dashboard BI:** balance, ingresos vs. gastos, tasa de ahorro, saldos por cuenta, gráfico últimos 6 meses, gasto por categoría (dona), top comercios y presupuestos con semáforo (verde/ámbar/rojo). Filtros *Este mes* / *3M*.
 - **Movimientos:** búsqueda, filtros por tipo (Gasto/Ingreso/Transferencia) y por cuenta, agrupados por día. Marcas visuales: *Captura IA* y *Recurrente*.
@@ -88,7 +88,7 @@ Los APK quedan en `build/app/outputs/flutter-apk/` (`app-arm64-v8a-release.apk`,
 - **Exportar:** Excel (Resumen, Movimientos, Por categoría, Por mes, Presupuestos), CSV y PDF resumen, respetando los filtros actuales y sin internet.
 - **Ajustes:** moneda PEN, categorías/cuentas/recurrentes administrables, tema claro/oscuro/automático, API key de Gemini (enmascarada, probar conexión, borrar) y borrado total de datos con doble confirmación.
 
-## 🔒 Privacidad y modo offline
+##  Privacidad y modo offline
 
 | | Sin internet | Con internet |
 |---|---|---|
@@ -99,7 +99,7 @@ Los APK quedan en `build/app/outputs/flutter-apk/` (`app-arm64-v8a-release.apk`,
 - La API key se guarda en el Keystore de Android, nunca en el código ni en el repositorio.
 - En el **plan gratuito** de Gemini, Google indica que el contenido enviado puede usarse para mejorar sus productos: por eso solo se envía la captura que tú eliges y totales agregados — jamás credenciales bancarias.
 
-## 🗂️ Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 Proyecto-Luquitas/
@@ -129,11 +129,11 @@ Proyecto-Luquitas/
 
 Los APK compilados **no** se versionan en git (ver `.gitignore`); la forma de distribuirlos es la [página de Releases](../../releases).
 
-## 🧱 Tecnología
+##  Tecnología
 
 Flutter 3.50 · Dart 3.14 · SQLite (sqflite) · Provider · connectivity_plus (estado real de internet vía DNS) · image_picker · flutter_secure_storage · http (Gemini REST) · fl_chart · excel · pdf · share_plus · Material 3 con transiciones Cupertino y scroll elástico estilo iOS.
 
-## 📄 Documentación
+##  Documentación
 
 - Especificaciones funcionales: [`docs/ESPECIFICACIONES.md`](docs/ESPECIFICACIONES.md)
 - Referencia visual de diseño: [`docs/Diseño de interfaces.txt`](docs/Diseño%20de%20interfaces.txt)
