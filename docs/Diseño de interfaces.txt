@@ -1,0 +1,3076 @@
+<!-- Inicio — Dashboard BI -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Inicio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS-style Minimal Top Utility Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6AgJfiGNkeeLcwsNSXW5_xGksPrelakndEAuL5X6eiXLI5rgxyByu4Gfq1v2TaO9VJ-1pOnlMnF0IlHpJ4fkC1lbmKq6SuIC-Go1epwWx-l-ilrvZqjyrC-8FEHw27JJSfMvsDMYqTpBnvdhjo4BzLtJ-QVjB3dCevgVOVvU0POkmXJELxpt1JCWNijnbG1Cl4DYB3AQz7biAcbJHdz1LoxgJU5m0VvYT11khcfTj6e-cH6TUaNgHwQ" alt="Logo Luquitas" class="w-7 h-7 rounded-sm object-cover shrink-0">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Luquitas</span>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-growth" data-design-text-token="label-md">
+        <span class="w-2 h-2 rounded-full bg-light-growth inline-block"></span>
+        Offline
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-sm flex flex-col gap-section">
+
+      <!-- iOS Large Title + Period Selector -->
+      <div class="flex items-end justify-between gap-gutter-md">
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Inicio</h1>
+        <!-- iOS Compact Segmented Filter -->
+        <div class="inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container">
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md shadow-sm">
+            <span data-design-text-token="label-md">Este mes</span>
+          </button>
+          <button type="button" class="px-gutter-md py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-md">
+            <span data-design-text-token="label-md">3M</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Balance Card (Brand Gradient: Forest Green -> Growth Green) -->
+      <section aria-label="Resumen del periodo" class="rounded-xl bg-gradient-to-br from-light-primary-container via-light-primary to-light-growth text-light-on-primary p-gutter-xl flex flex-col gap-gutter-lg shadow-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Balance · Diciembre 2026</span>
+            <span class="font-display text-display-lg-mobile text-light-on-primary tabular-nums" data-design-text-token="display-lg-mobile">S/ 2,340.50</span>
+          </div>
+          <span class="font-label text-label-md text-light-on-primary-container tabular-nums" data-design-text-token="label-md">Ahorro 52 %</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-light-on-primary/15">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Ingresos</span>
+            <span class="font-headline text-title-lg text-light-on-primary tabular-nums" data-design-text-token="title-lg">+ S/ 4,500.00</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Gastos</span>
+            <span class="font-headline text-title-lg text-light-on-primary tabular-nums" data-design-text-token="title-lg">− S/ 2,159.50</span>
+          </div>
+        </div>
+
+        <!-- Gold Gradient CTA -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-gradient-to-r from-logo-gold to-light-secondary-container text-light-on-secondary-container font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="label-lg">Analizar con IA</span>
+        </button>
+      </section>
+
+      <!-- iOS Inset Grouped List: Mis Cuentas -->
+      <section aria-label="Mis cuentas" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Mis cuentas</h2>
+          <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">S/ 6,420.50</span>
+        </div>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <a href="../movimientos/Movimientos.html" class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low rounded-t-xl">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-8 rounded-md bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Banco</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">S/ 3,850.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </a>
+
+          <a href="../movimientos/Movimientos.html" class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-8 rounded-md bg-gradient-to-br from-light-growth to-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Yape</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">S/ 482.50</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </a>
+
+          <a href="../movimientos/Movimientos.html" class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-8 rounded-md bg-gradient-to-br from-logo-growth to-light-growth text-light-on-growth-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Plin</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">S/ 318.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </a>
+
+          <a href="../movimientos/Movimientos.html" class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-8 rounded-md bg-gradient-to-br from-light-tertiary-container to-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">wallet</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Efectivo</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">S/ 270.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </a>
+
+          <a href="../movimientos/Movimientos.html" class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md hover:bg-light-surface-container-low rounded-b-xl">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-8 h-8 rounded-md bg-gradient-to-br from-logo-gold to-light-secondary text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">credit_card</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tarjeta</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">S/ 1,500.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Clean Minimal BI Card: Ingresos vs Gastos -->
+      <article class="rounded-xl bg-light-surface-container-lowest shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Ingresos vs. Gastos</h2>
+          <div class="flex items-center gap-gutter-md">
+            <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <span class="w-2 h-2 rounded-full bg-light-primary inline-block"></span>
+              Ing.
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <span class="w-2 h-2 rounded-full bg-logo-gold inline-block"></span>
+              Gas.
+            </span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-6 gap-gutter-sm items-end h-28 pt-gutter-sm">
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="flex items-end gap-gutter-xs h-20">
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-light-primary-container to-light-growth h-16"></div>
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-logo-gold to-light-secondary-container h-12"></div>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Jul</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="flex items-end gap-gutter-xs h-20">
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-light-primary-container to-light-growth h-16"></div>
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-logo-gold to-light-secondary-container h-14"></div>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ago</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="flex items-end gap-gutter-xs h-20">
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-light-primary-container to-light-growth h-20"></div>
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-logo-gold to-light-secondary-container h-10"></div>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Set</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="flex items-end gap-gutter-xs h-20">
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-light-primary-container to-light-growth h-16"></div>
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-logo-gold to-light-secondary-container h-14"></div>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Oct</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="flex items-end gap-gutter-xs h-20">
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-light-primary-container to-light-growth h-16"></div>
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-logo-gold to-light-secondary-container h-12"></div>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Nov</span>
+          </div>
+          <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+            <div class="flex items-end gap-gutter-xs h-20">
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-light-primary-container to-light-growth h-20"></div>
+              <div class="w-2.5 rounded-full bg-gradient-to-t from-logo-gold to-light-secondary-container h-10"></div>
+            </div>
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Dic</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Clean Presupuestos -->
+      <section aria-label="Presupuestos" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-on-surface px-gutter-xs" data-design-text-token="title-md">Presupuestos</h2>
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Alimentación</span>
+              <span class="font-label text-label-md text-light-growth tabular-nums" data-design-text-token="label-md">64 %</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r from-light-primary to-light-growth w-2/3"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Transporte</span>
+              <span class="font-label text-label-md text-warning tabular-nums" data-design-text-token="label-md">85 %</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full rounded-full bg-gradient-to-r from-logo-gold to-light-secondary-container w-5/6"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Entretenimiento</span>
+              <span class="font-label text-label-md text-light-error tabular-nums" data-design-text-token="label-md">108 %</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full rounded-full bg-light-error w-full"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- iOS-style Native Tab Bar -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest/95 border-t border-light-surface-container px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="InicioDashboard.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Inicio</span>
+        </a>
+
+        <a href="../movimientos/Movimientos.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Movimientos</span>
+        </a>
+
+        <div class="flex items-center justify-center">
+          <a href="../registrar-movimiento/RegistrarMovimiento.html" aria-label="Registrar movimiento" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-light-primary-container to-light-growth text-light-on-primary shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          </a>
+        </div>
+
+        <a href="../capturas-ia/CapturasIA.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">document_scanner</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Capturas</span>
+        </a>
+
+        <a href="../ajustes/Ajustes.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Ajustes</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- Movimientos -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Movimientos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS-style Minimal Top Utility Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6AgJfiGNkeeLcwsNSXW5_xGksPrelakndEAuL5X6eiXLI5rgxyByu4Gfq1v2TaO9VJ-1pOnlMnF0IlHpJ4fkC1lbmKq6SuIC-Go1epwWx-l-ilrvZqjyrC-8FEHw27JJSfMvsDMYqTpBnvdhjo4BzLtJ-QVjB3dCevgVOVvU0POkmXJELxpt1JCWNijnbG1Cl4DYB3AQz7biAcbJHdz1LoxgJU5m0VvYT11khcfTj6e-cH6TUaNgHwQ" alt="Logo Luquitas" class="w-7 h-7 rounded-sm object-cover shrink-0">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Luquitas</span>
+      </div>
+      <button type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">ios_share</span>
+        <span data-design-text-token="label-md">Exportar</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-sm flex flex-col gap-gutter-lg">
+
+      <!-- iOS Large Title -->
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Movimientos</h1>
+
+      <!-- iOS Search Field -->
+      <label class="relative flex items-center w-full">
+        <span class="sr-only">Buscar movimiento</span>
+        <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md" aria-hidden="true">search</span>
+        <input type="search" placeholder="Buscar comercio o categoría" class="w-full rounded-lg bg-light-surface-container border-0 pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary">
+      </label>
+
+      <!-- iOS Segmented Control -->
+      <div role="tablist" aria-label="Filtrar movimientos" class="grid grid-cols-4 gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container">
+        <button type="button" role="tab" aria-selected="true" class="py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-on-surface font-label text-label-md shadow-sm">
+          <span data-design-text-token="label-md">Todos</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-xs rounded-md text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Gastos</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-xs rounded-md text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Ingresos</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-xs rounded-md text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Transf.</span>
+        </button>
+      </div>
+
+      <!-- Hoy: iOS Inset Grouped List -->
+      <section aria-label="Hoy" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">Hoy · 13 dic</h2>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-9 h-9 rounded-full bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Mercado Central</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Yape · Captura IA</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-error tabular-nums shrink-0" data-design-text-token="title-md">− S/ 45.50</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">swap_horiz</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Banco → Yape</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Transferencia</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="title-md">↔ S/ 200.00</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-9 h-9 rounded-full bg-gradient-to-br from-light-tertiary-container to-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_bus</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Metropolitano</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Efectivo</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-error tabular-nums shrink-0" data-design-text-token="title-md">− S/ 12.00</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ayer: iOS Inset Grouped List -->
+      <section aria-label="Ayer" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">Ayer · 12 dic</h2>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-9 h-9 rounded-full bg-gradient-to-br from-light-growth to-logo-growth text-light-on-growth-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">payments</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Sueldo diciembre</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Banco · Recurrente</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-growth tabular-nums shrink-0" data-design-text-token="title-md">+ S/ 3,200.00</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="w-9 h-9 rounded-full bg-gradient-to-br from-logo-gold to-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Recibo de luz</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Plin</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-error tabular-nums shrink-0" data-design-text-token="title-md">− S/ 118.40</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- iOS-style Native Tab Bar -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest/95 border-t border-light-surface-container px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../inicio-dashboard/InicioDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Inicio</span>
+        </a>
+
+        <a href="Movimientos.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Movimientos</span>
+        </a>
+
+        <div class="flex items-center justify-center">
+          <a href="../registrar-movimiento/RegistrarMovimiento.html" aria-label="Registrar movimiento" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-light-primary-container to-light-growth text-light-on-primary shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          </a>
+        </div>
+
+        <a href="../capturas-ia/CapturasIA.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">document_scanner</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Capturas</span>
+        </a>
+
+        <a href="../ajustes/Ajustes.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Ajustes</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- Registrar Movimiento -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Nuevo movimiento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS Modal Sheet Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-surface-container">
+      <a href="../inicio-dashboard/InicioDashboard.html" class="font-body text-body-lg text-light-primary" data-design-text-token="body-lg">Cancelar</a>
+      <h1 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Nuevo movimiento</h1>
+      <a href="../capturas-ia/CapturasIA.html" aria-label="Subir captura IA" class="text-light-primary">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">photo_camera</span>
+      </a>
+    </header>
+
+    <!-- Main Form -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-section">
+
+      <!-- iOS Segmented Control -->
+      <div role="tablist" aria-label="Tipo de movimiento" class="grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container">
+        <button type="button" role="tab" aria-selected="true" class="py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-on-surface font-label text-label-md shadow-sm">
+          <span data-design-text-token="label-md">Gasto</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-xs rounded-md text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Ingreso</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-xs rounded-md text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Transferencia</span>
+        </button>
+      </div>
+
+      <!-- Clean Floating Amount Input -->
+      <section aria-label="Monto en soles" class="py-gutter-md flex flex-col items-center gap-gutter-xs">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Monto en soles</span>
+        <div class="flex items-baseline justify-center gap-gutter-sm">
+          <span class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">S/</span>
+          <input type="number" step="0.01" value="45.50" aria-label="Monto" class="w-40 border-0 bg-transparent text-center font-display text-display-lg-mobile text-light-on-surface tabular-nums focus:ring-0 p-0">
+        </div>
+      </section>
+
+      <!-- iOS Inset Grouped Form Fields -->
+      <section aria-label="Detalles" class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+        <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Categoría</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+            Alimentación
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </span>
+        </div>
+
+        <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Cuenta</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary" data-design-text-token="label-lg">
+            Yape
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </span>
+        </div>
+
+        <label class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-md text-light-on-surface shrink-0" data-design-text-token="body-md">Comercio</span>
+          <input type="text" value="Mercado Central" class="w-full border-0 bg-transparent text-right font-body text-body-md text-light-on-surface focus:ring-0 p-0">
+        </label>
+
+        <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Fecha</span>
+          <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">13 dic 2026</span>
+        </div>
+
+        <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Repetir</span>
+          <input type="checkbox" aria-label="Movimiento recurrente" class="w-5 h-5 rounded-full text-light-primary border-light-outline-variant focus:ring-light-primary">
+        </div>
+      </section>
+
+      <!-- Gradient Primary Button -->
+      <div class="mt-auto pt-gutter-lg">
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-lg rounded-full bg-gradient-to-r from-light-primary-container to-light-primary text-light-on-primary font-label text-label-lg shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Guardar movimiento</span>
+        </button>
+      </div>
+
+    </main>
+  </div>
+
+
+</body></html>
+
+<!-- Capturas IA -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Capturas IA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS-style Minimal Top Utility Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6AgJfiGNkeeLcwsNSXW5_xGksPrelakndEAuL5X6eiXLI5rgxyByu4Gfq1v2TaO9VJ-1pOnlMnF0IlHpJ4fkC1lbmKq6SuIC-Go1epwWx-l-ilrvZqjyrC-8FEHw27JJSfMvsDMYqTpBnvdhjo4BzLtJ-QVjB3dCevgVOVvU0POkmXJELxpt1JCWNijnbG1Cl4DYB3AQz7biAcbJHdz1LoxgJU5m0VvYT11khcfTj6e-cH6TUaNgHwQ" alt="Logo Luquitas" class="w-7 h-7 rounded-sm object-cover shrink-0">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Luquitas</span>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-growth" data-design-text-token="label-md">
+        <span class="w-2 h-2 rounded-full bg-light-growth inline-block"></span>
+        Offline
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-sm flex flex-col gap-section">
+
+      <!-- iOS Large Title -->
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Capturas</h1>
+
+      <!-- Streamlined 2-Action Row -->
+      <section aria-label="Agregar captura" class="grid grid-cols-2 gap-gutter-md">
+        <button type="button" class="rounded-xl bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm shadow-sm active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">photo_camera</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Tomar foto</span>
+        </button>
+
+        <button type="button" class="rounded-xl bg-light-surface-container-lowest text-light-on-surface p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm shadow-sm active:scale-95 transition-transform duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">photo_library</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Galería</span>
+        </button>
+      </section>
+
+      <!-- Por confirmar (§6.9) -->
+      <section aria-label="Listas para confirmar" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Por confirmar</h2>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">IA · 92 %</span>
+        </div>
+
+        <article class="rounded-xl bg-light-surface-container-lowest shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mercado Central</h3>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Alimentación · Yape · 13 dic</span>
+            </div>
+            <span class="font-headline text-headline-md text-light-error tabular-nums" data-design-text-token="headline-md">S/ 45.50</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" class="py-gutter-md rounded-full bg-light-surface-container text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">Descartar</span>
+            </button>
+            <button type="button" class="py-gutter-md rounded-full bg-gradient-to-r from-light-primary-container to-light-primary text-light-on-primary font-label text-label-md shadow-sm">
+              <span data-design-text-token="label-md">Guardar</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Pendientes -->
+      <section aria-label="Pendientes" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-title-md text-light-on-surface px-gutter-xs" data-design-text-token="title-md">Pendientes</h2>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Captura Plin #15</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Guardada localmente</span>
+          </div>
+          <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-gradient-to-r from-logo-gold to-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md">Procesar</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- iOS-style Native Tab Bar -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest/95 border-t border-light-surface-container px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../inicio-dashboard/InicioDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Inicio</span>
+        </a>
+
+        <a href="../movimientos/Movimientos.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Movimientos</span>
+        </a>
+
+        <div class="flex items-center justify-center">
+          <a href="../registrar-movimiento/RegistrarMovimiento.html" aria-label="Registrar movimiento" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-light-primary-container to-light-growth text-light-on-primary shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          </a>
+        </div>
+
+        <a href="CapturasIA.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">document_scanner</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Capturas</span>
+        </a>
+
+        <a href="../ajustes/Ajustes.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Ajustes</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- Ajustes -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Ajustes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS-style Minimal Top Utility Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin pt-gutter-md pb-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6AgJfiGNkeeLcwsNSXW5_xGksPrelakndEAuL5X6eiXLI5rgxyByu4Gfq1v2TaO9VJ-1pOnlMnF0IlHpJ4fkC1lbmKq6SuIC-Go1epwWx-l-ilrvZqjyrC-8FEHw27JJSfMvsDMYqTpBnvdhjo4BzLtJ-QVjB3dCevgVOVvU0POkmXJELxpt1JCWNijnbG1Cl4DYB3AQz7biAcbJHdz1LoxgJU5m0VvYT11khcfTj6e-cH6TUaNgHwQ" alt="Logo Luquitas" class="w-7 h-7 rounded-sm object-cover shrink-0">
+        <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Luquitas</span>
+      </div>
+      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">v1.1</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-sm flex flex-col gap-section">
+
+      <!-- iOS Large Title -->
+      <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Ajustes</h1>
+
+      <!-- Brand Gradient Identity Card -->
+      <section aria-label="Acerca de Luquitas" class="rounded-xl bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary p-gutter-lg flex items-center gap-gutter-md shadow-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6AgJfiGNkeeLcwsNSXW5_xGksPrelakndEAuL5X6eiXLI5rgxyByu4Gfq1v2TaO9VJ-1pOnlMnF0IlHpJ4fkC1lbmKq6SuIC-Go1epwWx-l-ilrvZqjyrC-8FEHw27JJSfMvsDMYqTpBnvdhjo4BzLtJ-QVjB3dCevgVOVvU0POkmXJELxpt1JCWNijnbG1Cl4DYB3AQz7biAcbJHdz1LoxgJU5m0VvYT11khcfTj6e-cH6TUaNgHwQ" alt="Logo Luquitas" class="w-12 h-12 rounded-lg object-cover shrink-0">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">Luquitas</span>
+          <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Datos locales · Sin nube ni cuentas</span>
+        </div>
+      </section>
+
+      <!-- iOS Inset Grouped List: General -->
+      <section aria-label="General" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">General</h2>
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Moneda principal</span>
+            <span class="font-body text-body-md text-light-primary" data-design-text-token="body-md">PEN (S/)</span>
+          </div>
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Categorías</span>
+            <span class="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              15
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </span>
+          </div>
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Cuentas</span>
+            <span class="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              5
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- iOS Inset Grouped List: Gemini AI -->
+      <section aria-label="Inteligencia Artificial" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">Gemini IA</h2>
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">API Key</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">••••4F9A</span>
+          </div>
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Modelo</span>
+            <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">gemini-3.8-flash</span>
+          </div>
+          <button type="button" class="w-full px-gutter-lg py-gutter-md text-left font-label text-label-lg text-light-primary hover:bg-light-surface-container-low rounded-b-xl">
+            <span data-design-text-token="label-lg">Probar conexión</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Danger Action -->
+      <section aria-label="Datos">
+        <button type="button" class="w-full rounded-xl bg-light-surface-container-lowest shadow-sm px-gutter-lg py-gutter-md text-center font-label text-label-lg text-light-error hover:bg-light-error-container">
+          <span data-design-text-token="label-lg">Borrar todos los datos</span>
+        </button>
+      </section>
+
+    </main>
+
+    <!-- iOS-style Native Tab Bar -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 inset-x-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest/95 border-t border-light-surface-container px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../inicio-dashboard/InicioDashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Inicio</span>
+        </a>
+
+        <a href="../movimientos/Movimientos.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Movimientos</span>
+        </a>
+
+        <div class="flex items-center justify-center">
+          <a href="../registrar-movimiento/RegistrarMovimiento.html" aria-label="Registrar movimiento" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-light-primary-container to-light-growth text-light-on-primary shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+          </a>
+        </div>
+
+        <a href="../capturas-ia/CapturasIA.html" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">document_scanner</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Capturas</span>
+        </a>
+
+        <a href="Ajustes.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Ajustes</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>
+
+<!-- Análisis IA -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Análisis IA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-12" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS Contextual Navigation Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-surface-container">
+      <a href="../inicio-dashboard/InicioDashboard.html" class="inline-flex items-center gap-gutter-xs font-body text-body-lg text-light-primary" data-design-text-token="body-lg">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+        Inicio
+      </a>
+      <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Análisis IA</span>
+      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Offline</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Period & Gradient Header Card -->
+      <section aria-label="Periodo analizado" class="rounded-xl bg-gradient-to-br from-light-primary-container via-light-primary to-light-growth text-light-on-primary p-gutter-lg flex items-center justify-between gap-gutter-md shadow-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Resumen guardado · 13 dic 2026</span>
+          <h1 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">Diciembre 2026</h1>
+        </div>
+        <span class="w-10 h-10 rounded-full bg-gradient-to-br from-logo-gold to-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+        </span>
+      </section>
+
+      <!-- Structured Markdown Summary (§6.11) -->
+      <article class="rounded-xl bg-light-surface-container-lowest shadow-sm p-gutter-lg flex flex-col gap-gutter-lg">
+        <section class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Resumen del periodo</h2>
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            Cerraste la primera quincena con un balance positivo de S/ 2,340.50 y una tasa de ahorro del 52 %, superando el ritmo de noviembre.
+          </p>
+        </section>
+
+        <section class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-surface-container">
+          <h2 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Dónde se concentra el gasto</h2>
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            Alimentación (S/ 640.00) y Transporte (S/ 340.00) concentran el 45 % de tus salidas. Tus gastos hormiga suman S/ 148.00 en compras menores con Yape.
+          </p>
+        </section>
+
+        <section class="flex flex-col gap-gutter-xs pt-gutter-md border-t border-light-surface-container">
+          <h2 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">Presupuestos en riesgo</h2>
+          <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+            Entretenimiento superó su límite (108 %) y Transporte alcanzó el 85 %. Conviene pausar salidas no esenciales hasta fin de mes.
+          </p>
+        </section>
+
+        <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-surface-container">
+          <h2 class="font-headline text-title-md text-light-primary" data-design-text-token="title-md">3 acciones concretas</h2>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-2 h-2 mt-2 rounded-full bg-light-growth shrink-0"></span>
+              <span data-design-text-token="body-md">Define un tope semanal de S/ 40 para consumos rápidos en Yape.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-2 h-2 mt-2 rounded-full bg-logo-gold shrink-0"></span>
+              <span data-design-text-token="body-md">Ajusta el presupuesto de Entretenimiento a S/ 300 para reflejar tu uso real.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="w-2 h-2 mt-2 rounded-full bg-light-primary shrink-0"></span>
+              <span data-design-text-token="body-md">Reserva S/ 1,200 de tu saldo en Banco al inicio del próximo mes.</span>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- Disclaimer (§6.11) -->
+      <p class="font-body text-body-sm text-light-on-surface-variant text-center px-gutter-md" data-design-text-token="body-sm">
+        Análisis generado por IA. Úsalo como orientación, no como asesoría financiera profesional.
+      </p>
+
+      <!-- Regenerate CTA -->
+      <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded-full bg-gradient-to-r from-logo-gold to-light-secondary-container text-light-on-secondary-container font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">refresh</span>
+        <span data-design-text-token="label-lg">Actualizar análisis</span>
+      </button>
+
+    </main>
+  </div>
+
+
+</body></html>
+
+<!-- Categorías y Presupuestos -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Categorías y Presupuestos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-12" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS Contextual Navigation Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-surface-container">
+      <a href="../ajustes/Ajustes.html" class="inline-flex items-center gap-gutter-xs font-body text-body-lg text-light-primary" data-design-text-token="body-lg">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+        Ajustes
+      </a>
+      <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Categorías</span>
+      <button type="button" aria-label="Nueva categoría" class="text-light-primary">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- iOS Segmented Control: Gastos / Ingresos (§5.2) -->
+      <div role="tablist" aria-label="Tipo de categoría" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded-lg bg-light-surface-container">
+        <button type="button" role="tab" aria-selected="true" class="py-gutter-xs rounded-md bg-light-surface-container-lowest text-light-on-surface font-label text-label-md shadow-sm">
+          <span data-design-text-token="label-md">Gastos (10)</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="py-gutter-xs rounded-md text-light-on-surface-variant font-label text-label-md">
+          <span data-design-text-token="label-md">Ingresos (5)</span>
+        </button>
+      </div>
+
+      <!-- iOS Inset Grouped List: Categorías con presupuesto -->
+      <section aria-label="Categorías de gasto" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">Con presupuesto mensual</h2>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-gradient-to-br from-light-primary-container to-light-growth text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Alimentación</span>
+                <span class="font-body text-body-sm text-light-growth tabular-nums" data-design-text-token="body-sm">S/ 640 / S/ 1,000 · 64 %</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-gradient-to-br from-logo-gold to-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions_bus</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Transporte</span>
+                <span class="font-body text-body-sm text-warning tabular-nums" data-design-text-token="body-sm">S/ 340 / S/ 400 · 85 %</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">movie</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Entretenimiento</span>
+                <span class="font-body text-body-sm text-light-error tabular-nums" data-design-text-token="body-sm">S/ 270 / S/ 250 · 108 %</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- iOS Inset Grouped List: Sin presupuesto asignado -->
+      <section aria-label="Otras categorías" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">Sin presupuesto</h2>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Vivienda</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Servicios básicos</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+              </span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Salud</span>
+            </div>
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>
+
+<!-- Mis Cuentas -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Mis Cuentas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col pb-12" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- iOS Contextual Navigation Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/95 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm border-b border-light-surface-container">
+      <a href="../ajustes/Ajustes.html" class="inline-flex items-center gap-gutter-xs font-body text-body-lg text-light-primary" data-design-text-token="body-lg">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+        Ajustes
+      </a>
+      <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Mis cuentas</span>
+      <button type="button" aria-label="Agregar cuenta" class="text-light-primary">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-section">
+
+      <!-- Total Saldo Gradient Card (§9) -->
+      <section aria-label="Saldo total" class="rounded-xl bg-gradient-to-br from-light-primary-container via-light-primary to-light-growth text-light-on-primary p-gutter-xl flex flex-col gap-gutter-xs shadow-sm">
+        <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Saldo total · Moneda principal (PEN)</span>
+        <span class="font-display text-display-lg-mobile text-light-on-primary tabular-nums" data-design-text-token="display-lg-mobile">S/ 6,420.50</span>
+      </section>
+
+      <!-- iOS Inset Grouped List: Cuentas genéricas (§5.3, §6.6) -->
+      <section aria-label="Cuentas activas" class="flex flex-col gap-gutter-sm">
+        <h2 class="font-label text-label-md text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-md">Cuentas activas (5)</h2>
+
+        <div class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-md bg-gradient-to-br from-light-primary-container to-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Banco</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cuenta bancaria</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">S/ 3,850.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-md bg-gradient-to-br from-light-growth to-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Yape</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Billetera digital</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">S/ 482.50</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-md bg-gradient-to-br from-logo-growth to-light-growth text-light-on-growth-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">smartphone</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Plin</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Billetera digital</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">S/ 318.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-md bg-gradient-to-br from-light-tertiary-container to-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">wallet</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Efectivo</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dinero físico</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">S/ 270.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </div>
+
+          <div class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="w-9 h-9 rounded-md bg-gradient-to-br from-logo-gold to-light-secondary text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">credit_card</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tarjeta</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Crédito / débito</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">S/ 1,500.00</span>
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Add New Account CTA -->
+      <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded-full bg-gradient-to-r from-light-primary-container to-light-primary text-light-on-primary font-label text-label-lg shadow-sm active:scale-95 transition-transform duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Agregar cuenta</span>
+      </button>
+
+    </main>
+  </div>
+
+
+</body></html>
+
+<!-- Onboarding 1 — Bienvenida -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Bienvenida</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col px-page-margin py-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Skip Action -->
+    <header class="flex items-center justify-end">
+      <a href="../inicio-dashboard/InicioDashboard.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-md">Omitir</a>
+    </header>
+
+    <!-- Hero Brand Visual -->
+    <main class="flex-1 flex flex-col items-center justify-center text-center gap-section py-gutter-xl">
+      <div class="w-32 h-32 rounded-xl bg-gradient-to-br from-light-primary-container to-light-growth p-gutter-xs shadow-md flex items-center justify-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6AgJfiGNkeeLcwsNSXW5_xGksPrelakndEAuL5X6eiXLI5rgxyByu4Gfq1v2TaO9VJ-1pOnlMnF0IlHpJ4fkC1lbmKq6SuIC-Go1epwWx-l-ilrvZqjyrC-8FEHw27JJSfMvsDMYqTpBnvdhjo4BzLtJ-QVjB3dCevgVOVvU0POkmXJELxpt1JCWNijnbG1Cl4DYB3AQz7biAcbJHdz1LoxgJU5m0VvYT11khcfTj6e-cH6TUaNgHwQ" alt="Logo Luquitas" class="w-full h-full rounded-lg object-cover">
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm max-w-xs">
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">Cada sol, bajo control.</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Tu dinero vive solo en tu celular. Registra ingresos, gastos y transferencias sin internet ni cuentas en la nube.
+        </p>
+      </div>
+
+      <!-- Minimal 3-pill value highlights -->
+      <div class="w-full max-w-xs rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container text-left">
+        <div class="px-gutter-lg py-gutter-md flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">cloud_off</span>
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Funciona 100 % sin internet</span>
+        </div>
+        <div class="px-gutter-lg py-gutter-md flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-title-lg text-light-growth" aria-hidden="true">lock</span>
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Privacidad local, sin rastreadores</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Step Indicator + Primary CTA -->
+    <footer class="flex flex-col items-center gap-gutter-lg pt-gutter-md">
+      <div class="flex items-center gap-gutter-sm" aria-label="Paso 1 de 3">
+        <span class="w-6 h-2 rounded-full bg-light-primary"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+      </div>
+
+      <a href="../onboarding-cuentas/OnboardingCuentas.html" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-lg rounded-full bg-gradient-to-r from-light-primary-container to-light-primary text-light-on-primary font-label text-label-lg shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg">Continuar</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>
+
+<!-- Onboarding 2 — Cuentas PEN -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — Tus cuentas en soles</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col px-page-margin py-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Nav -->
+    <header class="flex items-center justify-between">
+      <a href="../onboarding-bienvenida/OnboardingBienvenida.html" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-primary" data-design-text-token="body-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+        Atrás
+      </a>
+      <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Moneda: PEN (S/)</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 pt-gutter-xl flex flex-col gap-section">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Tus cuentas</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Creamos tus 5 cuentas en soles. Puedes ingresar su saldo inicial ahora o dejarlo para después.
+        </p>
+      </div>
+
+      <!-- iOS Inset Grouped Editable Initial Balances (§6.1) -->
+      <section aria-label="Saldos iniciales" class="rounded-xl bg-light-surface-container-lowest shadow-sm divide-y divide-light-surface-container">
+        <label class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Banco</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S/</span>
+            <input type="number" value="3850.00" class="w-24 border-0 bg-transparent text-right font-body text-body-md text-light-on-surface tabular-nums focus:ring-0 p-0">
+          </div>
+        </label>
+
+        <label class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Yape</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S/</span>
+            <input type="number" value="482.50" class="w-24 border-0 bg-transparent text-right font-body text-body-md text-light-on-surface tabular-nums focus:ring-0 p-0">
+          </div>
+        </label>
+
+        <label class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Plin</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S/</span>
+            <input type="number" value="318.00" class="w-24 border-0 bg-transparent text-right font-body text-body-md text-light-on-surface tabular-nums focus:ring-0 p-0">
+          </div>
+        </label>
+
+        <label class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Efectivo</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S/</span>
+            <input type="number" value="270.00" class="w-24 border-0 bg-transparent text-right font-body text-body-md text-light-on-surface tabular-nums focus:ring-0 p-0">
+          </div>
+        </label>
+
+        <label class="px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tarjeta</span>
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">S/</span>
+            <input type="number" value="1500.00" class="w-24 border-0 bg-transparent text-right font-body text-body-md text-light-on-surface tabular-nums focus:ring-0 p-0">
+          </div>
+        </label>
+      </section>
+    </main>
+
+    <!-- Step Indicator + Primary CTA -->
+    <footer class="flex flex-col items-center gap-gutter-lg pt-gutter-md">
+      <div class="flex items-center gap-gutter-sm" aria-label="Paso 2 de 3">
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-6 h-2 rounded-full bg-light-primary"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+      </div>
+
+      <a href="../onboarding-ia/OnboardingIA.html" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-lg rounded-full bg-gradient-to-r from-light-primary-container to-light-primary text-light-on-primary font-label text-label-lg shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg">Siguiente</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>
+
+<!-- Onboarding 3 — IA Opcional -->
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luquitas — IA Opcional</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'logo-forest': '#0A5C27',
+        'logo-gold': '#F5B719',
+        'logo-growth': '#48D145',
+        'logo-wallet': '#8C461B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004219',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A5C27',
+        'light-on-primary-container': '#C5FFC8',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBF24',
+        'light-on-secondary-container': '#261900',
+        'light-tertiary': '#612700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#7F3C11',
+        'light-on-tertiary-container': '#FFDBCA',
+        'light-growth': '#006E0E',
+        'light-on-growth': '#FFFFFF',
+        'light-growth-container': '#CAFFBB',
+        'light-on-growth-container': '#002201',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F0FDF1',
+        'light-on-background': '#131E17',
+        'light-surface': '#F0FDF1',
+        'light-surface-dim': '#D1DDD2',
+        'light-surface-bright': '#F0FDF1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF7EB',
+        'light-surface-container': '#E4F1E6',
+        'light-surface-container-high': '#DFEBE0',
+        'light-surface-container-highest': '#D9E6DA',
+        'light-on-surface': '#131E17',
+        'light-surface-variant': '#DBE5D8',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#BFC9BC',
+        'light-inverse-surface': '#28332B',
+        'light-inverse-on-surface': '#E7F4E8',
+        'light-inverse-primary': '#8CD895',
+        'dark-primary': '#8CD895',
+        'dark-on-primary': '#003914',
+        'dark-primary-container': '#0A5C27',
+        'dark-on-primary-container': '#C5FFC8',
+        'dark-secondary': '#FFCA59',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#E8AC01',
+        'dark-on-secondary-container': '#261900',
+        'dark-tertiary': '#FFB690',
+        'dark-on-tertiary': '#542100',
+        'dark-tertiary-container': '#7F3C11',
+        'dark-on-tertiary-container': '#FFDBCA',
+        'dark-growth': '#59E153',
+        'dark-on-growth': '#003A04',
+        'dark-growth-container': '#005308',
+        'dark-on-growth-container': '#CAFFBB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B160F',
+        'dark-on-background': '#D9E6DA',
+        'dark-surface': '#0B160F',
+        'dark-surface-dim': '#0B160F',
+        'dark-surface-bright': '#303C34',
+        'dark-surface-container-lowest': '#06100A',
+        'dark-surface-container-low': '#131E17',
+        'dark-surface-container': '#17221B',
+        'dark-surface-container-high': '#212C25',
+        'dark-surface-container-highest': '#2C3730',
+        'dark-on-surface': '#D9E6DA',
+        'dark-surface-variant': '#40493F',
+        'dark-on-surface-variant': '#BFC9BC',
+        'dark-outline': '#8A9387',
+        'dark-outline-variant': '#40493F',
+        'dark-inverse-surface': '#D9E6DA',
+        'dark-inverse-on-surface': '#28332B',
+        'dark-inverse-primary': '#216C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low flex flex-col px-page-margin py-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Nav -->
+    <header class="flex items-center justify-between">
+      <a href="../onboarding-cuentas/OnboardingCuentas.html" class="inline-flex items-center gap-gutter-xs font-body text-body-md text-light-primary" data-design-text-token="body-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+        Atrás
+      </a>
+      <a href="../inicio-dashboard/InicioDashboard.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-md">Omitir</a>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 pt-gutter-xl flex flex-col gap-section">
+      <div class="w-16 h-16 rounded-xl bg-gradient-to-br from-logo-gold to-light-secondary-container text-light-on-secondary-container flex items-center justify-center shadow-sm">
+        <span class="material-symbols-outlined text-display-lg-mobile" aria-hidden="true">auto_awesome</span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">IA bajo demanda</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Para leer capturas de Yape o generar resúmenes, Luquitas usa tu clave gratuita de Google Gemini solo cuando tengas internet y lo pidas.
+        </p>
+      </div>
+
+      <!-- Optional API Key Input (§6.1) -->
+      <section aria-label="Clave API opcional" class="rounded-xl bg-light-surface-container-lowest shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">API Key de Gemini (opcional)</span>
+          <input type="password" placeholder="Pega tu clave aquí o agrégala luego en Ajustes" class="w-full rounded-lg bg-light-surface-container border-0 px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary">
+        </label>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          Se guarda cifrada en el almacenamiento seguro del teléfono.
+        </span>
+      </section>
+    </main>
+
+    <!-- Step Indicator + Primary CTA -->
+    <footer class="flex flex-col items-center gap-gutter-lg pt-gutter-md">
+      <div class="flex items-center gap-gutter-sm" aria-label="Paso 3 de 3">
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-6 h-2 rounded-full bg-light-primary"></span>
+      </div>
+
+      <a href="../inicio-dashboard/InicioDashboard.html" class="w-full inline-flex items-center justify-center px-gutter-xl py-gutter-lg rounded-full bg-gradient-to-r from-light-primary-container to-light-growth text-light-on-primary font-label text-label-lg shadow-md active:scale-95 transition-transform duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg">Empezar a usar Luquitas</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>
